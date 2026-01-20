@@ -36,7 +36,7 @@
 #include <string.h>
 #include <X11/Xlib.h>
 #include <dlfcn.h>
-#define LIBXLIB "libXext.so"
+#define LIBXLIB "libXext.so.6"
 
 Bool XQueryExtension(Display* dpl, _Xconst char* name, int* major, int* event, int* error)
 {
@@ -98,3 +98,4 @@ Bool XShmQueryVersion(Display *display, int *major, int *minor, Bool *pixmaps)
   /* printf("Returning False for XShmQueryVersion\n",); */
   return False;
 }
+
